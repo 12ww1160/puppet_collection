@@ -34,13 +34,13 @@ Below is a collection of the Puppet modules I have written and published over ti
 
 All modules are specifically designed for  use with External Node Classifier (ENC), i.e. Foreman, and written for Rocky 9 and Puppet 8.  Any other OS using yum / dnf and systemd should work as well, but I have not tested it nor will I for the lack of resources.
 
-The modules themselves are free to use as per license, you might need to adjust to your own needs. Feedback and feature requests can be given at my [feedback portal](https://feedback.confdroid.com/).
+The modules themselves are free to use as per license, you might need to adjust to your own needs. Feedback and feature requests can be given at my [![feedback portal](https://5for.me/SWe_1P4)](https://feedback.confdroid.com/).
 
 [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/grizzly_coda)
 
 ## Overview
 
-### [confdroid_puppet](https://3for.me/fcjai)
+### [confdroid_puppet](https://5for.me/VvQmLzU)
 
 A Puppet module to configure a puppet environment:
 
@@ -52,7 +52,7 @@ A Puppet module to configure a puppet environment:
   - r10k deployment service
   - webhook listener to trigger r10k
 
-### [confdroid_prometheus](httpshttps://3for.me/vl9de)
+### [confdroid_prometheus](https://5for.me/MU8axlF)
 
 Configures Prometheus, a Time Series Collection and Processing server
 
@@ -61,7 +61,7 @@ Configures Prometheus, a Time Series Collection and Processing server
 - optionally adds remote writing to a Postgresql database via postgresql Adapter ( not part of this module)
 - Optionally allows pruning of the local TSDB
 
-### [confdroid_postgresql](https://3for.me/oja4z)
+### [confdroid_postgresql](https://5for.me/49cOAWL)
 
 Automate installation, configuration and management of all aspects of PostgreSQL(standalone)
 
@@ -72,7 +72,7 @@ Automate installation, configuration and management of all aspects of PostgreSQL
 - install and manage pg_bouncer (set `pl_use_pg_bouncer` to true)
 - enable SL / TLS manage TLS certificates (set `pl_ssl_enabled` to true and populate content externally through variables)
 
-### [confdroid_apache](https://3for.me/kdo6j)
+### [confdroid_apache](https://5for.me/SAvGmin)
 
 Install and configure a standalone empty Apache (httpd) server. The module is mainly to be used by other modules to add websites or services on top, i.e. Nagios, Wordpress etd.
 
@@ -81,7 +81,7 @@ Install and configure a standalone empty Apache (httpd) server. The module is ma
 - ensure the service is up and running
 - open the firewall
 
-### [confdroid_gitea](https://3for.me/s0tka)
+### [confdroid_gitea](https://5for.me/eIQY9_7)
 
 Install and configure a gitea standalone instance from non-packaged binaries.
 
@@ -90,7 +90,7 @@ Install and configure a gitea standalone instance from non-packaged binaries.
 - manage service file and status
 - manage the firewall port
 
-### [confdroid_php](https://3for.me/b5doc)
+### [confdroid_php](https://5for.me/ie9L7Dt)
 
 Install and configure PHP to allow multiple applications with different settings to run in parallel. Custom php.ini settings should be configured with the application in question.
 
@@ -98,7 +98,7 @@ Install and configure PHP to allow multiple applications with different settings
 - manage required directories including selinux contexts and permissions
 - manage required files including selinux contexts and permissions
 
-### [confdroid_nrpe](https://3for.me/77w07)
+### [confdroid_nrpe](https://5for.me/LVg_7zO)
 
 Install NRPE as client for Nagios to query the status of hosts and their services.
 
@@ -113,7 +113,7 @@ Install NRPE as client for Nagios to query the status of hosts and their service
 - manage selinux rule exceptions (optional)
 - manage NRPE service
 
-### [confdroid_nagios](https://3for.me/bh1d2)
+### [confdroid_nagios](https://5for.me/N3pHiwL)
 
 Install, configure and fully populate Nagios via Exports in PuppetDB
 
@@ -125,7 +125,7 @@ Install, configure and fully populate Nagios via Exports in PuppetDB
 - export client targets (hosts, services)
 - import resources in nagios (hosts, services, commands, contacts etc.)
 
-### [confdroid_fail2ban](https://3for.me/fqqjy)
+### [confdroid_fail2ban](https://5for.me/8wLxWOy)
 
 Install, configure and manage fail2ban to protect hosts and services against brute force attacks.
 
@@ -137,11 +137,11 @@ Install, configure and manage fail2ban to protect hosts and services against bru
   - jail.local (overrides default settings in jail.conf)
 - manage service
 
-### [control repo template](https://3for.me/nq00s)
+### [control repo template](https://5for.me/QAjtqCh)
 
 A template for starting a r10k control repo in a new puppet infrastructure
 
-### [confdroid_automatic](https://3for.me/wglig)
+### [confdroid_automatic](https://5for.me/upKlXqj)
 
 Install, configure and manage automatic OS system updates on RHEL-9 like operating systems using DNF.
 
@@ -150,13 +150,13 @@ Install, configure and manage automatic OS system updates on RHEL-9 like operati
 - manage main configurations files via parameters
 - manage service
 
-### [confdroid_selinux](https://3for.me/z2tsi)
+### [confdroid_selinux](https://5for.me/q7JGm4b)
 
 - Install binaries required for selinux and related tools
 - manage /etc/sysconfig/selinux file (file system permissions, selinux context, content)
 - manage current selinux status (permissive,enforcing)
 
-### [confdroid_ssh](https://3for.me/jhjim)
+### [confdroid_ssh](https://5for.me/IbC5Y_V)
 
 Install, configure and manage SSHD and ssh settings
 
@@ -166,11 +166,11 @@ Install, configure and manage SSHD and ssh settings
 - manage service
 - (optional) manage firewall
 
-### [confdroid_java](https://3for.me/erwc5)
+### [confdroid_java](https://5for.me/WkBcyR-)
 
 Install java binaries for usage with other modules, i.e. confdroid_jenkins, as specified in parameters.
 
-### [confdroid_alloy](https://3for.me/dcckx)
+### [confdroid_alloy](https://5for.me/si9hlvz)
 
 - install alloy binaries
 - install node exporter (optional, set `ay_manage_ne`to `true`)
@@ -179,7 +179,7 @@ Install java binaries for usage with other modules, i.e. confdroid_jenkins, as s
 - manage log rotation for rsyslog to allow adm membership
 - manage alloy service
 
-### [confdroid_haproxy](https://3for.me/rovxr)
+### [confdroid_haproxy](https://5for.me/tbUIKMf)
 
 install, configure and manage haproxy service configure proxies via define access
 
@@ -195,7 +195,7 @@ install, configure and manage haproxy service configure proxies via define acces
 - manage fail2ban integration (optional, requires confdroid_fail2ban module)
 - manage haproxy service and stats service
 
-### [confdroid_clamav](https://3for.me/xkozd)
+### [confdroid_clamav](https://5for.me/aGj3_46)
 
 install, configure and manage clamav / clamd
 
@@ -206,7 +206,7 @@ install, configure and manage clamav / clamd
 - set ConcurrentDatabaseReload option `yes`/`no` to optimize RAM consumption. defaults to `no`
 - manage `freshclam` and `clamd` services
 
-### [confdroid_ntp](https://3for.me/nbrws)
+### [confdroid_ntp](https://5for.me/eCYfmLD)
 
 install, configure and manage chrony as ntp server or client
 
